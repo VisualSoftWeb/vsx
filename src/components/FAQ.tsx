@@ -3,28 +3,28 @@ import { ChevronDown } from 'lucide-react'
 
 const faqs = [
   {
-    q: 'O que é a Loja de Agentes?',
-    a: 'É o marketplace interno da plataforma onde você encontra inteligências artificiais especializadas e prontas para uso (como Vendas, Atendimento, Agendamento, Triagem de RH e Suporte Técnico). Basta clicar em "+ Adicionar" para que o agente passe a fazer parte do ecossistema da sua empresa instantaneamente.',
+    q: 'O que é a VSX/AI?',
+    a: 'A VSX/AI é uma consultoria especializada em Inteligência Artificial. Ajudamos empresas a colocar agentes, automações e IA Generativa em prática, da estratégia à implementação, com acompanhamento próximo em cada etapa.',
   },
   {
-    q: 'Preciso saber programar para configurar os agentes?',
-    a: 'Não! A plataforma foi desenhada no modelo No-Code (sem código). Os agentes pré-prontos já vêm com a inteligência estruturada para a função deles. Se você quiser ajustar o comportamento, basta alterar as instruções em texto comum, de forma muito simples e intuitiva.',
+    q: 'Quais serviços vocês oferecem?',
+    a: 'Atuamos em três frentes: Agentes de IA Conversacional (atendimento, agendamento, suporte e vendas 24h por dia), Assistente de Tecnologia e Soluções Digitais (apoio remoto para configurar ferramentas, usar IA e automatizar tarefas) e criação de Sistemas, Sites e Aplicativos personalizados.',
   },
   {
-    q: 'Posso criar um agente totalmente personalizado do meu jeito?',
-    a: 'Sim! Para isso, basta utilizar o Agente Custom na nossa loja. Ele funciona como uma folha em branco onde você define o nome, as instruções detalhadas, a base de conhecimento específica da sua empresa, o modelo de IA e os canais de atendimento que ele vai operar.',
+    q: 'Como faço para contratar ou tirar uma dúvida?',
+    a: 'Escolha o serviço na seção "Fale Conosco" ou clique em "Falar com atendente" e converse diretamente com a nossa equipe pelo WhatsApp. Avaliamos a sua necessidade e indicamos a melhor solução para o seu caso.',
   },
   {
-    q: 'Como faço para conectar os agentes ao WhatsApp ou outros canais?',
-    a: 'Diretamente no painel do sistema, você encontra as opções de integração para conectar os agentes de forma rápida e automatizada aos principais canais de atendimento que seus clientes usam no dia a dia.',
+    q: 'Vocês atendem empresas de qual segmento?',
+    a: 'Atendemos diversos tipos de negócio, como e-commerce e varejo, clínicas e saúde, imobiliárias, advocacia, restaurantes e delivery, indústrias, educação e finanças. Se o seu caso não estiver na lista, fale conosco: analisamos cada projeto individualmente.',
   },
   {
-    q: 'Como funcionam os planos e pagamentos?',
-    a: 'Trabalhamos com recargas de créditos e assinaturas flexíveis para acompanhar o volume de interações do seu negócio. Aceitamos PIX, cartão de crédito e boleto bancário, garantindo ativação imediata para você não perder tempo.',
+    q: 'Preciso ter conhecimento técnico para contratar?',
+    a: 'Não. Cuidamos de toda a parte técnica, da configuração dos agentes à implementação das soluções. Se você precisa apenas de apoio para utilizar ferramentas e sistemas, o Assistente de Tecnologia e Soluções Digitais foi feito exatamente para isso.',
   },
   {
-    q: 'Vocês dão suporte ao cliente?',
-    a: 'Sim! Damos todo o suporte necessário ao cliente, com uma equipe disponível para ajudar desde a configuração inicial dos seus agentes até dúvidas do dia a dia. Você nunca estará sozinho: estamos prontos para garantir que sua experiência na plataforma seja sempre tranquila.',
+    q: 'Como funciona o acompanhamento depois da contratação?',
+    a: 'Você tem contato direto com a nossa equipe pelo WhatsApp desde a primeira conversa, durante a implementação e também no dia a dia, para ajustes, dúvidas e novas necessidades que surgirem.',
   },
 ]
 
